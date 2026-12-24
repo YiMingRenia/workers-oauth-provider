@@ -125,3 +125,12 @@ Crafted with ❤️ by the YiMingRenia/workers-oauth-provider community.
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](https://opensource.org/licenses/MIT)
 
 Made with coffee, curiosity, and way too many late nights. 🌙
+
+
+## Limitations
+Retrieval quality depends heavily on document quality and embedding models.
+Always verify critical facts manually.
+## Contributing
+Improvements to chunking, prompts and ranking logic are welcome.
+## License
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
