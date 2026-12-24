@@ -104,3 +104,24 @@ export default new OAuthProvider<Env>({
 ## Development
 
 Node 24 or newer. `npm install`, `npm run build`, `npm run check`. Changes that affect behavior or the public API need a Changeset; see [AGENTS.md](AGENTS.md) for conventions, [SECURITY.md](SECURITY.md) for vulnerability reporting, and [HISTORY.md](HISTORY.md) for how the library began.
+
+
+---
+
+Thanks for making it to the bottom of the README! 🙌
+
+If workers-oauth-provider helped you or your team:
+
+- ⭐ Star this repo — it's the single biggest way to show support
+- 🐛 Report bugs — we read every issue
+- 💡 Share ideas — discussions are open to everyone
+- 🤝 Contribute — we welcome PRs from all skill levels
+- 💜 Sponsor — keep this project sustainable
+
+Crafted with ❤️ by the YiMingRenia/workers-oauth-provider community.
+
+[![Last commit](https://img.shields.io/github/last-commit/YiMingRenia/workers-oauth-provider)](https://github.com/YiMingRenia/workers-oauth-provider/commits/main)
+[![Open issues](https://img.shields.io/github/issues/YiMingRenia/workers-oauth-provider)](https://github.com/YiMingRenia/workers-oauth-provider/issues)
+[![License](https://img.shields.io/badge/license-MIT-green.svg)](https://opensource.org/licenses/MIT)
+
+Made with coffee, curiosity, and way too many late nights. 🌙
